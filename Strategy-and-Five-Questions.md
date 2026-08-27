@@ -8,4 +8,4 @@
 
 Each answer uses `I need to ___ so that I can ___`.
 
-![Strategy engine](../images/diagrams/strategy-engine.png)
+![Strategy engine](images/diagrams/strategy-engine.png)

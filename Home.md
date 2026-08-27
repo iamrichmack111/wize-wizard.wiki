@@ -2,7 +2,7 @@
 
 Wize Wizard is a strategy-learning, decision-analysis, and execution workbench that turns an uncertain goal into a structured project plan.
 
-![Project lifecycle](../images/diagrams/project-lifecycle.png)
+![Project lifecycle](images/diagrams/project-lifecycle.png)
 
 ## Core workflow
 1. Define the project.
